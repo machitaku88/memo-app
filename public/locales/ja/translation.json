@@ -1,0 +1,55 @@
+{
+  "app": {
+    "name": "Groops NOTES",
+    "tagline": "グループ共有ノート"
+  },
+  "editor": {
+    "mode": {
+      "normal": "通常モード",
+      "swipe": "スワイプモード"
+    },
+    "undo": "元に戻す",
+    "rollback": "ロールバック",
+    "rollback_description": "編集開始地点に戻す",
+    "line_placeholder": "テキストを入力..."
+  },
+  "rollback": {
+    "title": "ロールバック",
+    "restore": "この時点に戻す",
+    "restore_confirm": "この時点の状態に戻しますか？現在の内容も自動保存されます。",
+    "no_snapshots": "スナップショットはありません",
+    "edit_start": "編集開始時",
+    "restored": "復元しました"
+  },
+  "lock": {
+    "editing": "{{name}} が編集中",
+    "locked_out": "他のユーザーが編集中のため、閲覧のみ可能です",
+    "expired": "ロックが期限切れになりました"
+  },
+  "document": {
+    "new": "新規ノート",
+    "delete": "削除",
+    "delete_confirm": "このノートを削除しますか？",
+    "untitled": "無題のノート",
+    "last_updated": "最終更新: {{date}}"
+  },
+  "auth": {
+    "login": "ログイン",
+    "signup": "新規登録",
+    "logout": "ログアウト",
+    "email": "メールアドレス",
+    "password": "パスワード"
+  },
+  "input_assist": {
+    "day_of_week": "曜日を挿入",
+    "member_mention": "メンバーをメンション"
+  },
+  "common": {
+    "save": "保存",
+    "cancel": "キャンセル",
+    "confirm": "確認",
+    "close": "閉じる",
+    "error": "エラーが発生しました",
+    "loading": "読み込み中..."
+  }
+}
