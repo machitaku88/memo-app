@@ -1,0 +1,55 @@
+{
+  "app": {
+    "name": "Groops NOTES",
+    "tagline": "Shared group notes"
+  },
+  "editor": {
+    "mode": {
+      "normal": "Normal",
+      "swipe": "Swipe"
+    },
+    "undo": "Undo",
+    "rollback": "Rollback",
+    "rollback_description": "Revert to edit start point",
+    "line_placeholder": "Enter text..."
+  },
+  "rollback": {
+    "title": "Rollback",
+    "restore": "Restore to this point",
+    "restore_confirm": "Restore to this point? Your current content will be saved automatically.",
+    "no_snapshots": "No snapshots available",
+    "edit_start": "Edit started",
+    "restored": "Restored"
+  },
+  "lock": {
+    "editing": "{{name}} is editing",
+    "locked_out": "Another user is editing. View only.",
+    "expired": "Lock has expired"
+  },
+  "document": {
+    "new": "New Note",
+    "delete": "Delete",
+    "delete_confirm": "Delete this note?",
+    "untitled": "Untitled Note",
+    "last_updated": "Last updated: {{date}}"
+  },
+  "auth": {
+    "login": "Log In",
+    "signup": "Sign Up",
+    "logout": "Log Out",
+    "email": "Email",
+    "password": "Password"
+  },
+  "input_assist": {
+    "day_of_week": "Insert day of week",
+    "member_mention": "Mention a member"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "close": "Close",
+    "error": "An error occurred",
+    "loading": "Loading..."
+  }
+}
